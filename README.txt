@@ -1,21 +1,40 @@
-ClickChain - Will a visitor buy?
-Graph Theory and Applications - Master 1 APE
-Ruwaida Al Harrasi and Tia Habib
+# ClickChain – Will a Visitor Buy?
 
-FILES
-- graph_theory.pdf        the report
-- markov_project.ipynb    the Python code, graph and results
-- small_visits.csv        the data: 20,000 visits (session, clicks, bought)
+**Graph Theory and Applications – Master 1 APE**
 
-HOW TO RUN
-1. Put markov_project.ipynb and small_visits.csv in the same folder.
-2. Install the packages:
+**Authors:** Ruwaida Al Harrasi and Tia Habib
+
+## Project Files
+
+- `graph_theory.pdf` – Project report
+- `markov_project.ipynb` – Python code, graph visualization and results
+- `small_visits.csv` – Sample dataset containing 20,000 visits (`session`, `clicks`, `bought`)
+
+## How to Run
+
+1. Place `markov_project.ipynb` and `small_visits.csv` in the same folder.
+2. Install the required packages:
+
+   ```bash
    python3 -m pip install numpy pandas networkx matplotlib notebook
-3. Open markov_project.ipynb and choose Run All.
+   ```
 
-DATA
-YOOCHOOSE dataset, RecSys Challenge 2015.
-Copy used: https://github.com/tomlinsonk/choice-set-opt
-small_visits.csv is a modified version: we removed the clicks made after the
-first purchase, made one row per visit, and picked 20,000 visits at random.
-The notebook shows the code we used for this.
+3. Open `markov_project.ipynb` in Jupyter Notebook or Google Colab.
+4. Run all cells using **Run All**.
+
+## Data Source
+
+The project uses the **YOOCHOOSE dataset**, from the RecSys Challenge 2015.
+
+Original dataset copy:  
+https://github.com/tomlinsonk/choice-set-opt
+
+## Data Preparation
+
+The `small_visits.csv` file is a modified version of the original dataset. The following steps were applied:
+
+- Removed clicks made after the first purchase.
+- Aggregated the data into one row per visit.
+- Randomly selected 20,000 visits.
+
+The notebook includes the code used for data preparation.

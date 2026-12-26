@@ -4,37 +4,26 @@
 
 **Authors:** Ruwaida Al Harrasi and Tia Habib
 
-## Project Files
-
+### Files
 - `graph_theory.pdf` – Project report
-- `markov_project.ipynb` – Python code, graph visualization and results
-- `small_visits.csv` – Sample dataset containing 20,000 visits (`session`, `clicks`, `bought`)
+- `markov_project.ipynb` – Python code, graph and results
+- `small_visits.csv` – Dataset containing 20,000 visits (session, clicks, bought)
 
-## How to Run
-
+### How to Run
 1. Place `markov_project.ipynb` and `small_visits.csv` in the same folder.
 2. Install the required packages:
+   `python3 -m pip install numpy pandas networkx matplotlib notebook`
+3. Open the notebook and select **Run All**.
 
-   ```bash
-   python3 -m pip install numpy pandas networkx matplotlib notebook
-   ```
+### Data Source
+YOOCHOOSE dataset – RecSys Challenge 2015.
 
-3. Open `markov_project.ipynb` in Jupyter Notebook or Google Colab.
-4. Run all cells using **Run All**.
+Dataset copy: https://github.com/tomlinsonk/choice-set-opt
 
-## Data Source
-
-The project uses the **YOOCHOOSE dataset**, from the RecSys Challenge 2015.
-
-Original dataset copy:  
-https://github.com/tomlinsonk/choice-set-opt
-
-## Data Preparation
-
-The `small_visits.csv` file is a modified version of the original dataset. The following steps were applied:
-
-- Removed clicks made after the first purchase.
-- Aggregated the data into one row per visit.
-- Randomly selected 20,000 visits.
+### Data Preparation
+The original dataset was modified to create `small_visits.csv`:
+- Clicks after the first purchase were removed.
+- Data was aggregated into one row per visit.
+- A random sample of 20,000 visits was selected.
 
 The notebook includes the code used for data preparation.

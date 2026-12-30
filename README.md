@@ -1,4 +1,4 @@
-# Will a Visitor Buy?
+# ClickChain – From Clicks to Decisions "Will a Visitor Buy?"
 
 **Graph Theory and Applications – Master 1 APE**
 

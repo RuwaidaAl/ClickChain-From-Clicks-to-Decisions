@@ -1,4 +1,4 @@
-# ClickChain – Will a Visitor Buy?
+# Will a Visitor Buy?
 
 **Graph Theory and Applications – Master 1 APE**
 

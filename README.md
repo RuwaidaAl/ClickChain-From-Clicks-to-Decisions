@@ -5,7 +5,7 @@
 **Authors:** Ruwaida Al Harrasi and Tia Habib
 
 ### Files
-- `graph_theory.pdf` – Project report
+- `Final Report.pdf` – Project report
 - `markov_project.ipynb` – Python code, graph and results
 - `small_visits.csv` – Dataset containing 20,000 visits (session, clicks, bought)
 
